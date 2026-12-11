@@ -1,0 +1,23 @@
+services:
+  mysql-watermark:
+    image: mysql:8.4
+    container_name: wm-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Đặt MYSQL_ROOT_PASSWORD trong .env}
+      MYSQL_DATABASE: wm-lab
+      MYSQL_USER: ${MYSQL_USER:?Đặt MYSQL_USER trong .env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Đặt MYSQL_PASSWORD trong .env}
+      TZ: Asia/Ho_Chi_Minh
+    ports:
+      - "127.0.0.1:3307:3306"
+    command:
+      [
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci",
+      ]
+    volumes:
+      - watermark_data:/var/lib/mysql
+
+volumes:
+  watermark_data:

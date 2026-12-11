@@ -1,0 +1,27 @@
+[server]
+address = "localhost"
+port = 8501
+
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2E6B4F"
+backgroundColor = "#F2F4F1"
+secondaryBackgroundColor = "#E5EAE6"
+textColor = "#23332D"
+borderColor = "#D3DBD6"
+font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap, sans-serif"
+baseFontSize = 15
+baseRadius = "6px"
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+showWidgetBorder = true
+chartCategoricalColors = ["#2E6B4F", "#8A9A92"]
+
+[theme.sidebar]
+backgroundColor = "#E5EAE6"

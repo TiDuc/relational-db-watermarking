@@ -1,0 +1,7 @@
+__pycache__/
+data/
+.vscode/
+_backup*/
+survey.sql
+.env
+tong-quan.txt
